@@ -35,7 +35,7 @@ Prerequisites
 • MongoDB running locally, or a MongoDB Atlas connection string
 
 1. Clone the repository
-git clone https://github.com/YOUR-USERNAME/inventory-mern.git
+git clone https://github.com/rajvishu4142/inventory-mern.git
 cd inventory-mern
 
 2. Backend setup
