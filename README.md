@@ -58,6 +58,7 @@ Access:------
 Public sign-up is disabled by design. The first Admin account is created directly in the database, and that Admin then adds Staff users from the Add User page.
 Environment Variables
 Secrets are never committed to this repository. Only .env.example files are included, with placeholder values.
+
 Author
 Raj Vishwakarma
 BCA final-year student, learning the MERN stack.
