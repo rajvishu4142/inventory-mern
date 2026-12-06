@@ -1,0 +1,139 @@
+.cards-containers {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    margin: 20px;
+}
+
+/* @media (min-width: 1025px) {
+    .cards-containers {
+        grid-template-columns: repeat(4, 1fr);
+    }
+} */
+
+@media (max-width: 1024px) {
+    .cards-containers {
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    }
+}
+
+/* Card Container */
+.stat-card {
+    min-width: 0;
+    border-radius: 10px;
+    padding: 10px 15px;
+    border: 1px solid #24654a;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+    height: 13vh;
+    max-width: none;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 10px;
+    transition: transform 0.2s ease-in-out, box-shadow 0.2s ease;
+}
+
+.stat-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 4px 12px var(--brdclr);
+    background-color: #9dd69d;
+    color: white;
+    border: 3px solid var(--brdclr);
+
+}
+
+/* Header Section (Icon + Text side-by-side) */
+.card-main {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+}
+
+.card-icon {
+    width: 40px;
+    height: 40px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+/* Right Text Section */
+.card-info {
+    display: flex;
+    flex-direction: column;
+}
+
+.card-title {
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--brdclr);
+}
+
+.card-value {
+    font-size: 20px;
+    font-weight: 700;
+    color: #0f172a;
+    margin-top: 4px;
+}
+
+/* Bottom Link */
+.card-link {
+    font-size: 13px;
+    font-weight: 600;
+    color: mediumvioletred;
+    text-decoration: none;
+    transition: color 0.2s ease;
+    margin-top: auto;
+}
+
+
+.card-link:hover {
+    text-decoration: underline;
+}
+
+/* |||||||||||||||||||||||-------------------------||||||||||||||||||||||||||||     
+--------------------All Cards Colors ke css hai sab------------
+||||||||||||||||||||||------------------- |||||||||||||||||||      
+ */
+
+.icon-blue {
+    background-color: var(--pclr);
+    color: red;
+}
+
+.icon-green {
+    background-color: #ccfbf1;
+    color: #0d9488;
+}
+
+.icon-orange {
+    background-color: #ffedd5;
+    color: #ea580c;
+}
+
+.icon-purple {
+    background-color: #f3e8ff;
+    color: #9333ea;
+}
+
+.icon-pink {
+    background-color: #9ce1cf;
+    color: #0a4872;
+}
+
+.icon-red {
+    background-color: #fee2e2;
+    color: #dc2626;
+}
+
+.icon-indigo {
+    background-color: #c7cfea;
+    color: #4f46e5;
+}
+
+.icon-cyan {
+    background-color: #cffafe;
+    color: #0891b2;
+}

@@ -1,0 +1,35 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: var(--bg);
+  width: 100vw;
+  height: 100vh;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: var(--text-main);
+}
+
+#root {
+  height: 100%;
+  width: 100%;
+}
+
+/* INVENTORY CSS COLORS BELOW OF CODE  */
+:root {
+  --bg: #e4f3ef;
+  --sidebar: #134E4A;
+  --primary: #0F766E;
+  --btn: #0f766ec7;
+
+
+
+  --h1clr: #F97316;
+  --pclr: #ebe9e6;
+  --labelclr: #234539;
+  --brdclr: #0f2d1e;
+  --card: darkseagreen;
+  --danger: #cd3333;
+}

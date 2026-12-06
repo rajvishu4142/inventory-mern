@@ -1,0 +1,23 @@
+# Environment files and secrets
+.env
+.env.*
+!.env.example
+Backend/.env
+Backend/.env.*
+!Backend/.env.example
+Frontend/.env
+Frontend/.env.*
+!Frontend/.env.example
+
+# Dependencies and build output
+**/node_modules/
+Frontend/dist/
+Frontend/dist-ssr/
+.vercel/
+
+# Logs and local tooling
+*.log
+npm-debug.log*
+Frontend/.vite/
+Backend/.vscode/
+Frontend/.vscode/

@@ -1,0 +1,146 @@
+.User-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.card-container {
+    display: flex;
+    background: #ffffff;
+    border-radius: 8px;
+    box-shadow: 8px 10px 6px -1px rgba(0, 0, 0, 0.1);
+    border: 2px solid #e2e8f0;
+    overflow: hidden;
+    padding: 15px;
+}
+
+.card-header {
+    background-color: var(--sidebar);
+    border-radius: 7px;
+    color: #ffffff;
+    padding: 1.25rem 1.5rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.card-header h1 {
+    font-size: 25px;
+    font-weight: 700;
+    color: var(--h1clr);
+}
+
+.card-body {
+    padding: 1.5rem;
+}
+
+.alert {
+    padding: 0.85rem 1.25rem;
+    border-radius: 6px;
+    font-size: 0.875rem;
+    margin-bottom: 1.25rem;
+}
+
+.alert-danger {
+    background-color: #fef2f2;
+    border: 1px solid #fecaca;
+    color: var(--danger);
+}
+
+.alert-danger ul {
+    padding-left: 1.25rem;
+    margin-top: 0.35rem;
+}
+
+.alert-success {
+    background-color: #f0fdf4;
+    border: 1px solid #bbf7d0;
+    color: #166534;
+}
+
+.form-option {
+    background-color: var(--txtclr);
+}
+
+.form-option:hover {
+    background-color: var(--btn);
+}
+
+
+
+.form-label span {
+    color: #ef4444;
+}
+
+.form-hint {
+    font-size: 0.75rem;
+    color: var(--btn);
+    margin-top: 0.25rem;
+}
+
+.form-row {
+    display: flex;
+    gap: 1rem;
+}
+
+/* --- FORMS --- */
+.form-group-box {
+    margin-bottom: 1.25rem;
+}
+
+.form-row .form-group-box {
+    flex: 1;
+}
+
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    padding: 0.65rem 1.25rem;
+    font-size: 0.9rem;
+    font-weight: 600;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+    transition: background 0.2s;
+    text-decoration: none;
+}
+
+.btn-primary {
+    background-color: var(--btn);
+    color: #ffffff;
+    width: 100%;
+}
+
+.btn-primary:hover {
+    background-color: var(--primary);
+}
+
+.btn-secondary {
+    background-color: #e2e8f0;
+    color: var(--btn);
+}
+
+.btn-secondary:hover {
+    background-color: var(--btn);
+}
+
+.password-wrapper {
+    position: relative;
+}
+
+.password-wrapper .toggle-password {
+    position: absolute;
+    right: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    cursor: pointer;
+    color: var(--btn);
+    font-size: 1rem;
+}
+
+.password-wrapper .toggle-password:hover {
+    color: var(--btn);
+}
