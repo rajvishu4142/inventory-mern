@@ -1,4 +1,5 @@
 ///////////////-------------Inventory Management System (MERN)---------------/////////////
+
 A full-stack Inventory Management System built with MongoDB, Express, React and Node.js. It helps a shop or business manage products, stock, purchases, sales, customers and suppliers, with separate dashboards for Admin and Staff.
 Features:
 • Role-based access: Admin and Staff have different dashboards and permissions
