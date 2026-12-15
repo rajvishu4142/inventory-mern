@@ -4,7 +4,7 @@ import Header from '../includes/Header';
 import Footer from '../includes/Footer';
 import { apiFetch } from '../../apiFetch';
 
-const API_URL = 'http://localhost:5000/api/products';
+const API_URL = 'https://inventory-mern-i29q.onrender.com/api/products';
 
 // Helper function to fetch products
 const requestProducts = async () => {

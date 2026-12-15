@@ -3,8 +3,8 @@ import Header from '../../includes/Header';
 import Footer from '../../includes/Footer';
 import { apiFetch } from '../../../apiFetch';
 
-const PRODUCT_API_URL = 'http://localhost:5000/api/products';
-const MOVEMENT_API_URL = 'http://localhost:5000/api/stock-movements';
+const PRODUCT_API_URL = 'https://inventory-mern-i29q.onrender.com/api/products';
+const MOVEMENT_API_URL = 'https://inventory-mern-i29q.onrender.com/api/stock-movements';
 
 const EMPTY_FORM = {
     product: '',

@@ -5,9 +5,9 @@ import Footer from '../../includes/Footer';
 import { apiFetch } from '../../../apiFetch';
 
 // Define the API endpoints for Purchases, Suppliers, and Products
-const API_URL = 'http://localhost:5000/api/purchases';
-const SUPPLIER_API_URL = 'http://localhost:5000/api/suppliers';
-const PRODUCT_API_URL = 'http://localhost:5000/api/products';
+const API_URL = 'https://inventory-mern-i29q.onrender.com/api/purchases';
+const SUPPLIER_API_URL = 'https://inventory-mern-i29q.onrender.com/api/suppliers';
+const PRODUCT_API_URL = 'https://inventory-mern-i29q.onrender.com/api/products';
 
 function Purchase() {
     // Sidebar toggle state

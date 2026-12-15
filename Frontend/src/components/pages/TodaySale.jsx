@@ -4,7 +4,7 @@ import Header from '../includes/Header';
 import Footer from '../includes/Footer';
 import { apiFetch } from '../../apiFetch';
 
-const API_URL = 'http://localhost:5000/api/sales';
+const API_URL = 'https://inventory-mern-i29q.onrender.com/api/sales';
 
 const getTodayDate = () => new Date().toISOString().slice(0, 10);
 

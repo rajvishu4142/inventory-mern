@@ -4,9 +4,9 @@ import Header from '../../includes/Header';
 import Footer from '../../includes/Footer';
 import { apiFetch } from '../../../apiFetch';
 
-const API_URL = 'http://localhost:5000/api/products';
-const CATEGORY_API_URL = 'http://localhost:5000/api/categories';
-const SUPPLIER_API_URL = 'http://localhost:5000/api/suppliers';
+const API_URL = 'https://inventory-mern-i29q.onrender.com/api/products';
+const CATEGORY_API_URL = 'https://inventory-mern-i29q.onrender.com/api/categories';
+const SUPPLIER_API_URL = 'https://inventory-mern-i29q.onrender.com/api/suppliers';
 
 const EMPTY_FORM = {
     _id: null,

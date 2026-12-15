@@ -4,9 +4,9 @@ import Header from '../../includes/Header';
 import Footer from '../../includes/Footer';
 import { apiFetch } from '../../../apiFetch';
 
-const API_URL = 'http://localhost:5000/api/sales';
-const CUSTOMER_API_URL = 'http://localhost:5000/api/customers';
-const PRODUCT_API_URL = 'http://localhost:5000/api/products';
+const API_URL = 'https://inventory-mern-i29q.onrender.com/api/sales';
+const CUSTOMER_API_URL = 'https://inventory-mern-i29q.onrender.com/api/customers';
+const PRODUCT_API_URL = 'https://inventory-mern-i29q.onrender.com/api/products';
 
 const today = () => new Date().toISOString().slice(0, 10);
 

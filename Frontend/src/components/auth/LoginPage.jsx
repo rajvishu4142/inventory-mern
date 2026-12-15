@@ -19,7 +19,7 @@ function LoginPage() {
         setIsSubmitting(true);
 
         try {
-            const response = await apiFetch("http://localhost:5000/api/users/login", {
+            const response = await apiFetch("https://inventory-mern-i29q.onrender.com/api/users/login", {
                 method: "POST",
                 headers: { "Content-Type": "application/json" },
                 body: JSON.stringify({

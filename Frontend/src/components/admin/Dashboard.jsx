@@ -3,7 +3,7 @@ import { Link } from 'react-router-dom';
 import '../styles/Dashboard.css';
 import { apiFetch } from '../../apiFetch';
 
-const API_BASE_URL = 'http://localhost:5000/api';
+const API_BASE_URL = 'https://inventory-mern-i29q.onrender.com/api';
 
 const fetchList = async (endpoint) => {
     const response = await apiFetch(`${API_BASE_URL}/${endpoint}`);

@@ -15,7 +15,7 @@ import {
     YAxis,
 } from 'recharts';
 
-const API_URL = 'http://localhost:5000/api/sales';
+const API_URL = 'https://inventory-mern-i29q.onrender.com/api/sales';
 
 const COLORS = ['#0f766e', '#14b8a6', '#f59e0b', '#6366f1', '#ef4444'];
 
